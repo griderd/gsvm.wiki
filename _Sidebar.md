@@ -1,2 +1,2 @@
 * CPU1
-** [Primitive Types](CPU1 Primitive Types)
+  * [Primitive Types](https://github.com/griderd/gsvm/wiki/CPU1-Primitive-Types)
