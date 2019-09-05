@@ -29,3 +29,9 @@ The handshake of the GSB is required for basic plug-and-play functionality. Any 
 1. Determine if the device is recognized
     1. If the device type is recognized by the host, register the device and load the driver, then the host sends `ack` to the device to indicate that the handshake is complete. 
     1. If the device is NOT recognized, the user must install the device driver. The host sends `ack` to the device, but the device will only be registered as a GSB device and may not work correctly.
+
+### HSACK Data Structure
+|Purpose|Offset|Size|
+|-|-|-|
+|Device type|0|2|
+|Device ID|2|2|
