@@ -19,7 +19,7 @@ The following control numbers are reserved by the GSB system. Some are already i
 |write|1|Host|Indicates data is expected to be written.|Data to be written.|No|No|
 |ack|2|Host|Acknowledges receipt of a signal,<br>resets ReadyToRead and Interrupt signals to false.|None|Yes|Yes|
 |hs|3|Host|Begins handshake request.|Interrupt channel|Yes|Yes|
-|hsack|4|Device|Acknowledges handshake request.|Device type, ID|No|Yes|
+|hsack|4|Device|Acknowledges handshake request.|Device type, ID|||
 |error|5|Either|Tells the host/device that the last request was invalid.|Any|No|No|
 
 ## Handshake Specification
