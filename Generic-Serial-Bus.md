@@ -13,3 +13,19 @@ The GSB request specification must be implemented in the software driver, and mu
 ### Reserved Control Numbers
 The following control numbers are reserved by the GSB system. Some are already implemented, and others are left to the device creator to implement but are required for correct device operation.
 
+|Name|Number|Source|Description|Data|Implemented|Required|
+|-|-|-|-|-|-|-|
+|read|0|Host|Indicates a value is expected to be returned.|N/A|No|No|
+|write|1|Host|Indicates data is expected to be written.|Data to be written.|No|No|
+|ack|2|Host|Acknowledges receipt of a signal,<br>resets ReadyToRead and Interrupt signals to false.|N/A|Yes|Yes|
+|hs|3|Host|Begins handshake request.|Interrupt channel|Yes|Yes|
+|hsack|4|Device|Acknowledges handshake request.|Device type, ID|No|Yes|
+
+## Handshake Specification
+The handshake of the GSB is required for basic plug-and-play functionality. Any non-speciality device that does not follow the provided specification will be rejected by the virtual machine without a specialty device driver.
+
+1. The host sends an `hs` signal to the device along with an interrupt channel.
+1. If the device accepts the interrupt channel, the device responds with `hsack`, and the device type and ID. Otherwise, the device responds with `bad` and the host starts over (goto 1) with a new interrupt channel.
+1. Determine if the device is recognized
+    1. If the device type is recognized by the host, register the device and load the driver, then the host sends `ack` to the device to indicate that the handshake is complete. 
+    1. If the device is NOT recognized, the user must install the device driver. The host sends `ack` to the device, but the device will only be registered as a GSB device and may not work correctly.
