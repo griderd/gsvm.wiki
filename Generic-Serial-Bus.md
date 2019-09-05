@@ -15,12 +15,12 @@ The following control numbers are reserved by the GSB system. Some are already i
 
 |Name|Number|Source|Description|Data|Implemented|Required|
 |-|-|-|-|-|-|-|
-|read|0|Host|Indicates a value is expected to be returned.|n/a|No|No|
+|read|0|Host|Indicates a value is expected to be returned.|Any|No|No|
 |write|1|Host|Indicates data is expected to be written.|Data to be written.|No|No|
-|ack|2|Host|Acknowledges receipt of a signal,<br>resets ReadyToRead and Interrupt signals to false.|n/a|Yes|Yes|
+|ack|2|Host|Acknowledges receipt of a signal,<br>resets ReadyToRead and Interrupt signals to false.|None|Yes|Yes|
 |hs|3|Host|Begins handshake request.|Interrupt channel|Yes|Yes|
 |hsack|4|Device|Acknowledges handshake request.|Device type, ID|No|Yes|
-|bad|5|Either|Tells the host/device that the last request was invalid.|n/a|No|No|
+|bad|5|Either|Tells the host/device that the last request was invalid.|Any|No|No|
 
 ## Handshake Specification
 The handshake of the GSB is required for basic plug-and-play functionality. Any non-speciality device that does not follow the provided specification will be rejected by the virtual machine without a specialty device driver.
