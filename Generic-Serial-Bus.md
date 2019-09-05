@@ -20,7 +20,7 @@ The following control numbers are reserved by the GSB system. Some are already i
 |ack|2|Host|Acknowledges receipt of a signal,<br>resets ReadyToRead and Interrupt signals to false.|None|Yes|Yes|
 |hs|3|Host|Begins handshake request.|Interrupt channel|Yes|Yes|
 |hsack|4|Device|Acknowledges handshake request.|Device type, ID|No|Yes|
-|bad|5|Either|Tells the host/device that the last request was invalid.|Any|No|No|
+|error|5|Either|Tells the host/device that the last request was invalid.|Any|No|No|
 
 ## Handshake Specification
 The handshake of the GSB is required for basic plug-and-play functionality. Any non-speciality device that does not follow the provided specification will be rejected by the virtual machine without a specialty device driver.
