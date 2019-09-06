@@ -18,7 +18,8 @@ Read/write is handled via the `read` and `write` commands as per the GSB standar
 
 ## Error Codes
 If the control code is 5 (`error`), the following values may be in the data field.
+
 |Error Code|Meaning|
-|-|-|
+|----------|-------|
 |0|Unknown error|
-|1|Cannot write read-only memory|
+|1|Cannot write read only memory|
