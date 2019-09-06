@@ -14,5 +14,11 @@ Disk drives are a virtual stored memory device. When they are created, they can 
 |ping|7|Either|When sending a `ping` from A to B, B is to `reply` back.|None|
 |reply|8|Either|The response to a `ping` request.|None|
 
-
 Read/write is handled via the `read` and `write` commands as per the GSB standard, and the handshake command system is implemented also. Disk drive-specific commands are `len`, `ping`, and `reply`. `ping` and `reply` may be used by either device to ensure connectivity, for example before a transferring data.
+
+## Error Codes
+If the control code is 5 (`error`), the following values may be in the data field.
+|Error Code|Meaning|
+|-|-|
+|0|Unknown error|
+|1|Cannot write read-only memory|
