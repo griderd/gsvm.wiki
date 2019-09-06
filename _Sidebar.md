@@ -1,26 +1,26 @@
 * GSVM Namespace
   * Components
     * Clocks
-        * [ClockGenerator Class](https://github.com/griderd/gsvm/wiki/ClockGenerator-Class)
-        * [DebugStepping Class](https://github.com/griderd/gsvm/wiki/DebugStepping-Class)
-        * [ThreadedClock Class](https://github.com/griderd/gsvm/wiki/ThreadedClock-Class)
+        * [ClockGenerator](https://github.com/griderd/gsvm/wiki/ClockGenerator)
+        * [DebugStepping](https://github.com/griderd/gsvm/wiki/DebugStepping)
+        * [ThreadedClock](https://github.com/griderd/gsvm/wiki/ThreadedClock)
     * Controllers
-        * [GraphicsCard Class](https://github.com/griderd/gsvm/wiki/GraphicsCard-Class)
-        * [MemoryAccessData Class](https://github.com/griderd/gsvm/wiki/MemoryAccessData-Class)
-        * [Northbridge Class](https://github.com/griderd/gsvm/wiki/Northbridge-Class)
-        * [Southbridge Class](https://github.com/griderd/gsvm/wiki/Southbridge-Class)
-        * [GraphicsCard Class](https://github.com/griderd/gsvm/wiki/GraphicsCard-Class)
+        * [GraphicsCard](https://github.com/griderd/gsvm/wiki/GraphicsCard)
+        * [MemoryAccessData](https://github.com/griderd/gsvm/wiki/MemoryAccessData)
+        * [Northbridge](https://github.com/griderd/gsvm/wiki/Northbridge)
+        * [Southbridge](https://github.com/griderd/gsvm/wiki/Southbridge)
+        * [GraphicsCard](https://github.com/griderd/gsvm/wiki/GraphicsCard)
     * Exceptions
-        * [MemoryAccessException Class](https://github.com/griderd/gsvm/wiki/MemoryAccessException-Class)
+        * [MemoryAccessException](https://github.com/griderd/gsvm/wiki/MemoryAccessException)
     * Mem
-        * [Registers Class](https://github.com/griderd/gsvm/wiki/Registers-Class)
-    * [CPU Class](https://github.com/griderd/gsvm/wiki/CPU-Class)
-    * [ALU Class](https://github.com/griderd/gsvm/wiki/ALU-Class)
-    * [Memory Class](https://github.com/griderd/gsvm/wiki/Memory-Class)
+        * [Registers](https://github.com/griderd/gsvm/wiki/Registers)
+    * [CPU](https://github.com/griderd/gsvm/wiki/CPU)
+    * [ALU](https://github.com/griderd/gsvm/wiki/ALU)
+    * [Memory](https://github.com/griderd/gsvm/wiki/Memory)
   * Constructs
     * [Data Types](https://github.com/griderd/gsvm/wiki/Data-Types)
-    * [MemoryMap Class](https://github.com/griderd/gsvm/wiki/MemoryMap-Class)
-    * [SmartPointer Class](https://github.com/griderd/gsvm/wiki/SmartPointer-Class)
+    * [MemoryMap](https://github.com/griderd/gsvm/wiki/MemoryMap)
+    * [SmartPointer](https://github.com/griderd/gsvm/wiki/SmartPointer)
 * CPU1
   * [Primitive Types](https://github.com/griderd/gsvm/wiki/CPU1-Primitive-Types)
   * Assembly Language
