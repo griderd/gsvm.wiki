@@ -3,7 +3,7 @@ Disk drives are a virtual stored memory device. When they are created, they can 
 ## Control Codes
 
 |Name|Number|Source|Description|Data|
-|-|-|-|-|-|-|-|
+|-|-|-|-|-|
 |read|0|Host|Indicates data should be read from the disk.|Address|
 |write|1|Host|Indicates data is expected to be written.|Address|
 |ack|2|Host|Acknowledges receipt of a signal,<br>resets ReadyToRead and Interrupt signals to false.|None|
