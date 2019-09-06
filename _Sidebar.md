@@ -21,6 +21,8 @@
     * [Data Types](https://github.com/griderd/gsvm/wiki/Data-Types)
     * [MemoryMap](https://github.com/griderd/gsvm/wiki/MemoryMap)
     * [SmartPointer](https://github.com/griderd/gsvm/wiki/SmartPointer)
+  * Devices
+    * [DiskDrive](https://github.com/griderd/gsvm/wiki/DiskDrive)    
 * CPU1
   * [Primitive Types](https://github.com/griderd/gsvm/wiki/CPU1-Primitive-Types)
   * Assembly Language
