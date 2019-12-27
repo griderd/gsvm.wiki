@@ -28,3 +28,4 @@
   * Assembly Language
     * [Instructions](https://github.com/griderd/gsvm/wiki/CPU1-Assembly-Instructions)
     * [Branching Statements](https://github.com/griderd/gsvm/wiki/CPU1-Assembly---Branching-Statements)
+  * [Registers](https://github.com/griderd/gsvm/wiki/CPU1-Registers)
