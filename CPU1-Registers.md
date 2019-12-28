@@ -29,6 +29,7 @@ CPU1 has the following registers:
 | DX| 2| 16-bit general purpose register| The upper 8 bits of this register can be accessed via DH, and the lower 8 bits can be accessed via DL |
 | DH| 1| 8-bit general purpose register|  |
 | DL| 1| 8-bit general purpose register|  |
-| ABP| 2| Array base pointer|  |
-| AEI| 2| Array element index|  |
-| AEL| 2| Array element length|  |
+| ABP| 2| Array base pointer|The address of the array |
+| AEI| 2| Array element index|The index of the array element in question |
+| AEL| 2| Array element length|The length in bytes of each element |
+|AEP|2|Array element pointer|The address of the element in question | 
