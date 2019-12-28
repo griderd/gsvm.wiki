@@ -14,23 +14,19 @@ CPU1 has the following registers:
 | FLAGS| 8| FLAGS register| Contains CPU/ALU state flags |
 | SVM| 2| Shared video memory| Contains a pointer to the 2000-byte shared video memory segment |
 | EAX| 4| 32-bit general purpose register| The lower 16-bits of this register can be accessed via AX |
-| AX| 2| 16-bit general purpose register| The upper 8 bits of this register can be accessed via AH, and the 
-      lower 8 bits can be accessed via AL |
+| AX| 2| 16-bit general purpose register| The upper 8 bits of this register can be accessed via AH, and the lower 8 bits can be accessed via AL |
 | AH| 1| 8-bit general purpose register|  |
 | AL| 1| 8-bit general purpose register|  |
 | EBX| 4| 32-bit general purpose register| The lower 16-bits of this register can be accessed via BX |
-| BX| 2| 16-bit general purpose register| The upper 8 bits of this register can be accessed via BH, and the 
-      lower 8 bits can be accessed via BL |
+| BX| 2| 16-bit general purpose register| The upper 8 bits of this register can be accessed via BH, and the lower 8 bits can be accessed via BL |
 | BH| 1| 8-bit general purpose register|  |
 | BL| 1| 8-bit general purpose register|  |
 | ECX| 4| 32-bit general purpose register| The lower 16-bits of this register can be accessed via CX |
-| CX| 2| 16-bit general purpose register| The upper 8 bits of this register can be accessed via CH, and the 
-      lower 8 bits can be accessed via CL |
+| CX| 2| 16-bit general purpose register| The upper 8 bits of this register can be accessed via CH, and the lower 8 bits can be accessed via CL |
 | CH| 1| 8-bit general purpose register|  |
 | CL| 1| 8-bit general purpose register|  |
 | EDX| 4| 32-bit general purpose register| The lower 16-bits of this register can be accessed via DX |
-| DX| 2| 16-bit general purpose register| The upper 8 bits of this register can be accessed via DH, and the 
-      lower 8 bits can be accessed via DL |
+| DX| 2| 16-bit general purpose register| The upper 8 bits of this register can be accessed via DH, and the lower 8 bits can be accessed via DL |
 | DH| 1| 8-bit general purpose register|  |
 | DL| 1| 8-bit general purpose register|  |
 | ABP| 2| Array base pointer|  |
