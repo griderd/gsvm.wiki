@@ -3,7 +3,7 @@ This file system is designed for virtual disks to be read by GSVM. It is meant a
 ## Boot Sector
 The first 512 bytes of the disk must contain the boot sector, even for a non-bootable disk. This file system does not have a field for detecting a non-bootable disk, but you may implement one within your bootstrap code - for example, inserting a variable indicating if it's bootable, or loading a number into AX determining if it's bootable by the caller.
 
-As the boot sector is 512 bytes long, it can be fully loaded in 32-byte chunks in 16 loop cycles. The bootstrap code is limited to 486 bytes, or 60 instructions on the CPU1.
+As the boot sector is 512 bytes long, it can be fully loaded in one cycle. The bootstrap code is limited to 486 bytes, or 60 instructions on the CPU1.
 
 |PART|OFFSET|SIZE|DESCRIPTION|
 |----|------|----|-----------|
@@ -12,4 +12,3 @@ As the boot sector is 512 bytes long, it can be fully loaded in 32-byte chunks i
 |File system label|16|8 bytes|An 8-character ASCII string|
 |Bootstrap code|24|486 bytes|Code to load up in the OS.|
 |Boot signature|510|2 bytes|Boot sector signature (BB66h)|
-
