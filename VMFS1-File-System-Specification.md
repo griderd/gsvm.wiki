@@ -12,3 +12,14 @@ As the boot sector is 512 bytes long, it can be fully loaded in one cycle. The b
 |File system label|16|8 bytes|An 8-character ASCII string|
 |Bootstrap code|24|486 bytes|Code to load up in the OS.|
 |Boot signature|510|2 bytes|Boot sector signature (BB66h)|
+
+## File Table
+The initial version of VMFS1 only supports a flat file table. A single sector is 512 bytes long.
+
+A 1.44 MB disk contains 2880 sectors. Each file must start in its own sector and be contiguous. There is a single file table for a 1.44 MB disk, which is 180 sectors long and can support up to 2880 files.
+
+| Index | Length | Name         |
+|-------|--------|--------------|
+| 0     | 28     | Filename     |
+| 28    | 2      | Start Sector |
+| 30    | 2      | Length       |
