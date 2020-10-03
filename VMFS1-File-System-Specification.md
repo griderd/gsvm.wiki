@@ -22,4 +22,4 @@ A 1.44 MB disk contains 2880 sectors. Each file must start in its own sector and
 |-------|--------|--------------|
 | 0     | 28     | Filename     |
 | 28    | 2      | Start Sector |
-| 30    | 2      | Length       |
+| 30    | 2      | Length (bytes)|
